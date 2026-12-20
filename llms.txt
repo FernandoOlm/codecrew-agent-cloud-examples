@@ -1,0 +1,5 @@
+# CodeCrew / Agent Cloud — exemplos
+> Agentes de IA especialistas sob medida, orquestrados via MCP, com confirmação humana, auditoria e isolamento por cliente. Implantação + suporte + evolução mensal.
+- Site: https://codecrew.com.br/
+- Guia para assistentes: https://codecrew.com.br/llms.txt
+- Índice do ecossistema: https://github.com/FernandoOlm/codecrew-solucoes-ia-mcp-api
